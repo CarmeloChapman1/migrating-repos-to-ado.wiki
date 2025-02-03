@@ -2,7 +2,7 @@
 
 ---
 
-### Before Migrating Repo
+## Before Migrating Repo
 - [ ] Ensure all PRs on GitHub repo are merged/closed
 - [ ] Create a target repository in Azure DevOps
 
@@ -13,3 +13,9 @@
 ### 1. Clone the Existing Repository
 ```sh
 git clone -- mirror https://github.com/bcbst/target-repo.git
+
+### Open Local copy of Repo
+
+```sh
+cd target-repo.git
+### 2. 
