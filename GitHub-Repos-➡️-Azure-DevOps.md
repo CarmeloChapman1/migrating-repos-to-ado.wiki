@@ -12,7 +12,7 @@
 
 ### 1. Clone the Existing Repository
 ```sh
-git clone -- mirror https://github.com/bcbst/target-repo.git.
+git clone -- mirror https://github.com/bcbst/target-repo.git
 ```
 ### 2. Open Local copy of Repo
 
