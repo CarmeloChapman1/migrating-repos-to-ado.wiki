@@ -12,4 +12,4 @@
 
 ### 1. Clone the Existing Repository
 ```sh
-gi
+git clone -- mirror https://github.com/bcbst/your-repo.git
