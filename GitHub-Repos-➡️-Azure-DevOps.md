@@ -14,7 +14,7 @@
 ```sh
 git clone -- mirror https://github.com/bcbst/target-repo.git.
 ```
-### Open Local copy of Repo
+### 2. Open Local copy of Repo
 
 ```sh
 cd target-repo.git
