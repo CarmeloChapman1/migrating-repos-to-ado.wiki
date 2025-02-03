@@ -3,8 +3,8 @@
 ---
 
 ### Before Migrating Repo
-- [ ] Ensure all PRs are merged/closed
-- [ ] Create  Repository in Azure DevOps
+- [ ] Ensure all PRs on GitHub repo are merged/closed
+- [ ] Create new repository in Azure DevOps
 
 ---
 
