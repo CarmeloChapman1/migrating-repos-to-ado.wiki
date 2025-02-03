@@ -7,3 +7,9 @@
 - [ ] Ensure Admin access to both Github and Azure DevOps
 
 ---
+
+## Migration Steps
+
+### 1. Clone the Existing Repository
+```sh
+gi
